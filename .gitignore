@@ -1,0 +1,23 @@
+# Data folders
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.venv/
+env/
